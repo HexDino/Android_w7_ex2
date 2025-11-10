@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifeCycle</string>
+    <string name="calculator_title">Calculator</string>
+    <string name="register_title">Register</string>
+
+    <!-- Calculator strings -->
+    <string name="btn_ce">CE</string>
+    <string name="btn_c">C</string>
+    <string name="btn_bs">BS</string>
+    <string name="btn_divide">/</string>
+    <string name="btn_multiply">x</string>
+    <string name="btn_minus">-</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_equals">=</string>
+    <string name="btn_plus_minus">+/-</string>
+    <string name="btn_dot">.</string>
+
+    <!-- Register strings -->
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="birthday">Birthday</string>
+    <string name="select">Select</string>
+    <string name="address">Address</string>
+    <string name="email">Email</string>
+    <string name="terms">I agree to Terms of Use</string>
+    <string name="register">Register</string>
+    <string name="registration_success">Registration Successful!</string>
+    <string name="fill_all_fields">Please fill in all required fields</string>
+
+    <!-- Currency Converter strings -->
+    <string name="currency_converter_title">Currency Converter</string>
+    <string name="from_currency">From Currency</string>
+    <string name="to_currency">To Currency</string>
+    <string name="enter_amount">Enter amount</string>
+    <string name="converted_amount">Converted amount</string>
+
+    <!-- Number List strings -->
+    <string name="number_list_title">Number List</string>
+    <string name="enter_number">Enter a number</string>
+    <string name="odd_number">Số lẻ</string>
+    <string name="prime_number">Số nguyên tố</string>
+    <string name="perfect_number">Số hoàn hảo</string>
+    <string name="even_number">Số chẵn</string>
+    <string name="square_number">Số chính phương</string>
+    <string name="fibonacci_number">Số Fibonacci</string>
+    <string name="no_numbers_found">Không có số nào thỏa mãn</string>
+</resources>
+
